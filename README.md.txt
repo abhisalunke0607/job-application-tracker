@@ -62,3 +62,11 @@ _Add screenshots of the login page and the board here._
 ## Author
 
 Abhijeet
+
+
+**Live demo:** https://job-application-tracker-khaki-pi.vercel.app
+
+> The backend runs on a free plan, so the first request after a period of inactivity can take up to a minute.
+
+![Login](docs/login.png)
+![Board](docs/board.png)
